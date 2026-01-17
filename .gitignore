@@ -1,0 +1,15 @@
+.ipynb_checkpoints/
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+Data/Raw/
+Data/processed/
+
+# Models
+models/*.pkl
+models/*.json
+
+# Python
+__pycache__/
+*.pyc
